@@ -144,6 +144,103 @@
         }
     }
 
+
+    /* Modern mobile editor skin — scoped to PhoText; desktop and editor messaging stay unchanged. */
+    @media (max-width: 760px) {
+        body:has(.photext-page) .photext-page {
+            padding: 22px 0 calc(28px + env(safe-area-inset-bottom));
+            color: #f5f2ed;
+            background:
+                radial-gradient(ellipse at 50% -8%, rgba(176,132,79,.16), transparent 25rem),
+                linear-gradient(180deg,#090a0c 0%,#101114 52%,#090a0c 100%);
+        }
+        body:has(.photext-page) .photext-shell { width: min(100% - 24px, 560px); }
+        body:has(.photext-page) .photext-head { margin-bottom: 16px; }
+        body:has(.photext-page) .photext-kicker { color: #c9a477; letter-spacing: .16em; font-size: 9px; }
+        body:has(.photext-page) .photext-kicker::before { background:#bd9565; box-shadow:0 0 14px rgba(189,149,101,.55); }
+        body:has(.photext-page) .photext-head h1 { margin: 10px 0 8px; font-size: clamp(32px,9vw,43px); letter-spacing:-.055em; }
+        body:has(.photext-page) .photext-head h1 span { color:#c9a477 !important; }
+        body:has(.photext-page) .photext-head p { max-width: 38rem; color:#a3a0a0; font-size:12px; line-height:1.65; }
+        body:has(.photext-page) .photext-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:14px; }
+        body:has(.photext-page) .photext-btn {
+            min-height:46px; padding:0 10px; border-radius:13px;
+            border-color:rgba(201,164,119,.22); background:#17181b; color:#e8e2d9;
+            font-size:10px; box-shadow:none;
+        }
+        body:has(.photext-page) .photext-btn.primary,
+        body:has(.photext-page) .photext-upload-button {
+            border-color:#c49b6a; background:linear-gradient(135deg,#d2b184,#9b7146);
+            color:#17120d; box-shadow:0 9px 24px rgba(169,126,78,.2);
+        }
+        body:has(.photext-page) .photext-upload-card {
+            margin:18px auto 16px; padding:22px 14px 16px; border-radius:20px;
+            border-color:rgba(201,164,119,.2);
+            background:radial-gradient(circle at 90% 0,rgba(190,148,97,.10),transparent 220px),#121316;
+            box-shadow:0 18px 48px rgba(0,0,0,.28);
+        }
+        body:has(.photext-page) .photext-upload-card h2 { font-size:23px; line-height:1.12; color:#f5f1eb; }
+        body:has(.photext-page) .photext-upload-card>p { margin:9px auto 18px; font-size:11px; color:#a5a0a0; }
+        body:has(.photext-page) .photext-dropzone {
+            min-height:190px; padding:18px 12px; gap:11px; border-radius:16px;
+            border-color:rgba(201,164,119,.4); background:#0c0d0f;
+        }
+        body:has(.photext-page) .photext-upload-icon {
+            width:52px;height:52px;border-radius:16px;border-color:rgba(201,164,119,.3);
+            background:rgba(201,164,119,.1);color:#d2b184;
+        }
+        body:has(.photext-page) .photext-dropzone strong { font-size:13px; }
+        body:has(.photext-page) .photext-dropzone small { font-size:10px; }
+        body:has(.photext-page) .photext-upload-button { min-height:45px; border-radius:12px; }
+        body:has(.photext-page) .photext-upload-formats { gap:5px; margin-top:12px; }
+        body:has(.photext-page) .photext-upload-formats span { padding:5px 8px; color:#b5aaa0; }
+        body:has(.photext-page) .photext-preview { margin-top:13px; border-color:rgba(201,164,119,.22); }
+        body:has(.photext-page) .photext-toolbar {
+            display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;
+            padding:10px; margin-bottom:10px; border-radius:16px;
+            border-color:rgba(201,164,119,.17); background:#131417;
+        }
+        body:has(.photext-page) .photext-toolbar .photext-btn,
+        body:has(.photext-page) .photext-toolbar label.photext-btn {
+            width:100%; min-width:0; min-height:44px; margin:0; justify-content:center;
+            border-color:rgba(201,164,119,.2); background:#1b1c20; color:#e8e2d9;
+            border-radius:11px; font-size:10px;
+        }
+        body:has(.photext-page) .photext-toolbar .photext-change-file { grid-column:1/-1; }
+        body:has(.photext-page) .photext-toolbar .photext-btn.primary { grid-column:1/-1; background:linear-gradient(135deg,#d2b184,#9b7146); color:#17120d; }
+        body:has(.photext-page) .photext-toolbar select { color:#f0e9df !important; background:#1b1c20 !important; }
+        body:has(.photext-page) .photext-toolbar select option { background:#17181b; }
+        body:has(.photext-page) .photext-toolbar input[type=range] { width:64px !important; accent-color:#c9a477; }
+        body:has(.photext-page) .photext-status { grid-column:1/-1; min-width:0; padding:3px 2px 1px; font-size:10px; }
+        body:has(.photext-page) .photext-frame-top {
+            padding:11px 12px; border-color:rgba(201,164,119,.2);
+            border-radius:15px 15px 0 0; background:#17181b;
+        }
+        body:has(.photext-page) .photext-brand-mark {
+            border-color:rgba(201,164,119,.45); background:rgba(201,164,119,.12); color:#d2b184;
+        }
+        body:has(.photext-page) .photext-frame-brand strong { font-size:11px; }
+        body:has(.photext-page) .photext-frame-brand small { font-size:9px; color:#a19b95; }
+        body:has(.photext-page) .photext-frame-label { border-color:rgba(201,164,119,.2); color:#c9a477; font-size:8px; }
+        body:has(.photext-page) .photext-frame-wrap { border-color:rgba(201,164,119,.25); border-radius:0 0 15px 15px; background:#0c0d0f; }
+        body:has(.photext-page) .photext-frame { height: min(68svh,720px); min-height:420px; }
+        body:has(.photext-page) .photext-notice { margin:12px 2px 0; color:#898580; font-size:9px; line-height:1.6; }
+        body:has(.photext-page) .photext-notice::before { border-color:rgba(201,164,119,.3); color:#c9a477; }
+        body:has(.photext-page) .studio-header,
+        body:has(.photext-page) .studio-header.is-scrolled {
+            background:rgba(12,13,15,.97); border-bottom-color:rgba(201,164,119,.2);
+        }
+        body:has(.photext-page) .studio-brand-mark,
+        body:has(.photext-page) .studio-menu-toggle,
+        body:has(.photext-page) .studio-account-trigger,
+        body:has(.photext-page) .studio-action-link { border-color:rgba(201,164,119,.25); }
+    }
+    @media (max-width: 390px) {
+        body:has(.photext-page) .photext-shell { width:calc(100% - 20px); }
+        body:has(.photext-page) .photext-head h1 { font-size:31px; }
+        body:has(.photext-page) .photext-toolbar .photext-btn { font-size:9px; padding-inline:7px; }
+        body:has(.photext-page) .photext-frame-label { letter-spacing:.04em; }
+    }
+
 </style>
 @endpush
 
