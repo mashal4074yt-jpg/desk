@@ -241,6 +241,88 @@
         body:has(.photext-page) .photext-frame-label { letter-spacing:.04em; }
     }
 
+
+    /* Final PhoText overrides: remove legacy emerald styling and prevent mobile iframe overflow. */
+    body:has(.photext-page) {
+        --studio-gold:#c6a174 !important;
+        --studio-gold-light:#e0c49d !important;
+        --studio-gold-deep:#806044 !important;
+        --studio-gold-soft:rgba(198,161,116,.10) !important;
+        --studio-cyan:#c6a174 !important;
+        --studio-purple:#9b7958 !important;
+        background:#090a0c !important;
+    }
+    body:has(.photext-page) .photext-page {
+        color:#f2eee8 !important;
+        background:radial-gradient(ellipse at 50% 0,rgba(164,125,79,.12),transparent 30rem),linear-gradient(180deg,#090a0c,#121316 55%,#090a0c) !important;
+    }
+    body:has(.photext-page) .photext-shell { max-width:1080px; }
+    body:has(.photext-page) .photext-upload-card,
+    body:has(.photext-page) .photext-toolbar,
+    body:has(.photext-page) .photext-frame-top {
+        border-color:rgba(198,161,116,.24) !important;
+        background:#151619 !important;
+        box-shadow:0 16px 42px rgba(0,0,0,.28) !important;
+    }
+    body:has(.photext-page) .photext-upload-card h2,
+    body:has(.photext-page) .photext-frame-brand strong { color:#f3eee7 !important; }
+    body:has(.photext-page) .photext-upload-card>p,
+    body:has(.photext-page) .photext-frame-brand small { color:#aaa39a !important; }
+    body:has(.photext-page) .photext-dropzone {
+        border-color:rgba(198,161,116,.42) !important;
+        background:#0d0e10 !important;
+    }
+    body:has(.photext-page) .photext-upload-icon {
+        color:#d5b58a !important;
+        border-color:rgba(198,161,116,.35) !important;
+        background:rgba(198,161,116,.10) !important;
+    }
+    body:has(.photext-page) .photext-upload-button,
+    body:has(.photext-page) .photext-btn.primary {
+        color:#17120d !important;
+        border-color:#c6a174 !important;
+        background:linear-gradient(135deg,#ddc39d,#a98256) !important;
+        box-shadow:0 8px 22px rgba(169,126,78,.18) !important;
+    }
+    body:has(.photext-page) .photext-btn,
+    body:has(.photext-page) label.photext-btn {
+        color:#e8e1d7 !important;
+        border-color:rgba(198,161,116,.24) !important;
+        background:#1b1c20 !important;
+    }
+    body:has(.photext-page) .photext-status,
+    body:has(.photext-page) .photext-upload-status { color:#d4b58d !important; }
+    body:has(.photext-page) .photext-frame-label { color:#d4b58d !important; border-color:rgba(198,161,116,.25) !important; }
+    body:has(.photext-page) .photext-frame-wrap {
+        width:100% !important; max-width:100% !important; min-width:0 !important;
+        overflow:hidden !important; border-color:rgba(198,161,116,.25) !important;
+        background:#0b0c0e !important;
+    }
+    body:has(.photext-page) iframe.photext-frame {
+        display:block !important; width:100% !important; max-width:100% !important;
+        min-width:0 !important; box-sizing:border-box !important;
+        border:0 !important;
+    }
+    body:has(.photext-page) .studio-header,
+    body:has(.photext-page) .studio-header.is-scrolled {
+        background:rgba(10,11,13,.97) !important;
+        border-bottom:1px solid rgba(198,161,116,.22) !important;
+    }
+    body:has(.photext-page) .studio-menu-toggle,
+    body:has(.photext-page) .studio-account-trigger,
+    body:has(.photext-page) .studio-action-link,
+    body:has(.photext-page) .studio-brand-mark {
+        border-color:rgba(198,161,116,.30) !important;
+    }
+    @media(max-width:760px) {
+        body:has(.photext-page) .photext-shell { width:calc(100% - 24px) !important; max-width:560px !important; }
+        body:has(.photext-page) .photext-frame-wrap { border-radius:0 0 15px 15px !important; }
+        body:has(.photext-page) iframe.photext-frame {
+            width:100% !important; min-width:0 !important; max-width:100% !important;
+            height:72svh !important; min-height:520px !important;
+        }
+    }
+
 </style>
 @endpush
 
